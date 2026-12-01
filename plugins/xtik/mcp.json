@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "xtik": {
+      "url": "https://www.xtik.co.il/api/mcp"
+    }
+  }
+}

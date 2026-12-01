@@ -1,0 +1,18 @@
+{
+  "name": "xtik",
+  "owner": {
+    "name": "Y.S. Forex Tech LTD",
+    "email": "support@xtik.co.il"
+  },
+  "metadata": {
+    "description": "XTIK: connect your Israeli investment portfolio to your AI assistant",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "xtik",
+      "source": "./plugins/xtik",
+      "description": "Ask about your XTIK portfolio, and add holdings and transactions from chat"
+    }
+  ]
+}

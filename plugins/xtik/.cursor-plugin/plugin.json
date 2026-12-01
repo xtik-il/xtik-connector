@@ -1,0 +1,15 @@
+{
+  "name": "xtik",
+  "displayName": "XTIK",
+  "version": "1.0.0",
+  "description": "Israeli portfolio tracker: ask about your holdings, today's change, dividends and capital-gains tax, and add data from broker statements or screenshots. Every change is previewed and saved only after you approve.",
+  "author": {
+    "name": "Y.S. Forex Tech LTD",
+    "email": "support@xtik.co.il"
+  },
+  "homepage": "https://www.xtik.co.il",
+  "repository": "https://github.com/xtik-il/xtik-connector",
+  "license": "MIT",
+  "keywords": ["xtik", "portfolio", "investments", "israel", "tase", "dividends", "tax", "finance", "mcp"],
+  "logo": "assets/logo.png"
+}
