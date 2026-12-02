@@ -22,7 +22,7 @@ Many users write in Hebrew. Answer in the user's language. Amounts carry their c
 
 If the user has no accounts in XTIK yet, do not stop at "you have no holdings". Offer to build the portfolio now:
 - the user sends a screenshot of their broker app, a broker statement, or simply lists what they hold (name or ticker, quantity, and the price they paid if known);
-- then use `preview_create_account` to create the account with those holdings.
+- then use `preview_import_holdings` with `new_account_name` to create the account together with those holdings (one preview, one approval).
 
 ## Changing data
 
